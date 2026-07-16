@@ -1,0 +1,3 @@
+# Stride
+
+Conteúdo técnico...
